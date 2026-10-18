@@ -49,20 +49,6 @@ SegmentState/
     └── 📂 manuscript_scripts/          # Preserved source utilities
 ```
 
-Original source code and datasets are retained. Only paper-letter filenames and the benchmark runner were renamed; existing algorithms were not rewritten. Original experiment CSV/JSON and execution-plan text records are retained; **paper PDFs, TeX, bibliography/typesetting sources, generated figure PDFs, and compiled binaries are not shipped**.
-
-## 🛠️ Setup
-
-**Requirements:** Python 3.10+ with NumPy, pandas, and Matplotlib. Native benchmarking additionally requires Linux, a C++17 compiler, and **matching DuckDB development headers plus `libduckdb.so`**. The original recorded run used **DuckDB 1.5.5** (SourceID `d8cdaa33fd`).
-
-```bash
-git clone https://github.com/<YOUR-ACCOUNT>/SegmentState.git
-cd SegmentState
-python -m pip install -r requirements.txt
-```
-
-Replace the placeholder GitHub account after publishing. DuckDB Python wheels **alone** are not guaranteed to supply `duckdb.h` and the linkable shared library used by the C++ runner.
-
 ## ▶️ Running the Experiments
 
 ### 🎲 1. Broad LOCF/SUM semantic validation (10,000 cases)
@@ -136,7 +122,3 @@ The manuscript reports **60,000 LOCF/SUM semantic cases**, a separately evaluate
 ## 🧾 Source Preservation
 
 See [`docs/source_inventory.md`](docs/source_inventory.md) for an original-to-new file mapping with SHA-256 checksums; the root `README.md` is the only README in this repository. All **nine original Python scripts**, the **C++ benchmark**, the **SQL comparator**, and the **native benchmark shell script** are retained; only filename references in affected scripts were changed. The manuscript-only `build_paper.sh`, paper source, generated figures, and compiled executable are intentionally omitted.
-
-## ⚖️ License and Provenance
-
-See [`LICENSE_NOTICE.md`](LICENSE_NOTICE.md) and [`docs/PROVENANCE.json`](docs/PROVENANCE.json). The source archive does not grant an explicit open-source redistribution license; verify that you have appropriate rights and choose a license before publishing. If the associated manuscript is under anonymous review, also confirm the venue's public-repository and anonymity requirements.
