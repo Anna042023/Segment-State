@@ -51,7 +51,7 @@ SegmentState/
 
 ## ▶️ Running the Experiments
 
-### 🎲 1. Broad LOCF/SUM semantic validation (10,000 cases)
+### 🎲 1. Broad LOCF/SUM semantic validation
 
 From the repository root:
 
@@ -65,7 +65,7 @@ python experiments/semantic_randomized/run_semantic_stress.py \
 
 The original program evaluates direct bucket materialization and segment-based LOCF/SUM across five grid widths, four origins, and varying observation counts and selected ranges. It writes a result CSV and (optionally, as implemented in the original) a local coverage figure. Files in `outputs/` are not tracked.
 
-### 🎯 2. Targeted semantic validation (50,000 cases)
+### 🎯 2. Targeted semantic validation
 
 ```bash
 python experiments/semantic_edge_cases/run_edge_stress.py \
