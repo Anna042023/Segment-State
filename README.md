@@ -1,6 +1,4 @@
-# 🧩 Segment-State
-
-**Ownership-Preserving Segment Substitution for Gap-Fill Aggregation**
+# 🧩 Segment-State: Ownership-Preserving Segment Substitution for Gap-Fill Aggregation
 
 This repository collects the **original source code and experimental records** available in the Segment-State artifact. Instead of expanding a sparse observation history into every generated time bucket, Segment-State uses compact, **ownership-preserving segments** to represent the bucket dependencies needed for semantically correct aggregation.
 
