@@ -5,7 +5,7 @@ This repository collects the **original source code and experimental records** a
 ## ✨ Main Contributions
 
 1. **🔐 Ownership-aware substitution.** Formalizes bucket identity, ownership/dependency, partitioning, nulls, clipping, and aggregate-closure conditions that make a compact segment representation a safe substitute for generated gap-fill buckets.
-2. **⚙️ Exact compact aggregation.** For LOCF + SUM, aggregates each owner's bucket multiplicity without materializing buckets. A **native DuckDB C-API aggregate** is compared with Direct gap fill and Generic segment SQL in the same-runtime benchmark. The paper also studies linear interpolation + SUM as a separate affine-kernel semantic instance. The source for that kernel is **not** present in this archive.
+2. **⚙️ Exact compact aggregation.** For LOCF+SUM, aggregates each owner's bucket multiplicity without materializing buckets. A **native DuckDB C-API aggregate** is compared with Direct gap fill and Generic segment SQL in the same-runtime benchmark. The paper also studies linear interpolation+SUM as a separate affine-kernel semantic instance. The source for that kernel is **not** present in this archive.
 3. **🔄 Ownership-based maintenance boundaries.** Describes local repair of changed LOCF owner partitions, version-consistent state validity, and when rebuilding can be preferable. The packaged source supplies semantic checks and query-side benchmarks but not a complete runnable maintenance benchmark.
 
 ## 🗂️ Repository Layout
