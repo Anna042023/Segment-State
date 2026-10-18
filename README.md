@@ -5,7 +5,7 @@ This repository collects the **original source code and experimental records** a
 ## ✨ Main Contributions
 
 1. **🔐 Ownership-aware substitution.** Formalizes bucket identity, ownership/dependency, partitioning, nulls, clipping, and aggregate-closure conditions that make a compact segment representation a safe substitute for generated gap-fill buckets.
-2. **⚙️ Exact compact aggregation.** For LOCF + SUM, aggregates each owner's bucket multiplicity without materializing buckets. A **native DuckDB C-API aggregate** is compared with Direct gap fill and Generic segment SQL in the same-runtime benchmark. The paper also studies linear interpolation + SUM as a separate affine-kernel semantic instance; that kernel's source is **not** present in this archive.
+2. **⚙️ Exact compact aggregation.** For LOCF + SUM, aggregates each owner's bucket multiplicity without materializing buckets. A **native DuckDB C-API aggregate** is compared with Direct gap fill and Generic segment SQL in the same-runtime benchmark. The paper also studies linear interpolation + SUM as a separate affine-kernel semantic instance. The source for that kernel is **not** present in this archive.
 3. **🔄 Ownership-based maintenance boundaries.** Describes local repair of changed LOCF owner partitions, version-consistent state validity, and when rebuilding can be preferable. The packaged source supplies semantic checks and query-side benchmarks but not a complete runnable maintenance benchmark.
 
 ## 🗂️ Repository Layout
@@ -103,7 +103,7 @@ The original shell script compiles `three_route_benchmark.cpp` and launches **fi
 | **Generic segment SQL** | Read preconstructed owner intervals and aggregate clipped overlap lengths with ordinary SQL |
 | **Native Segment-State** | Call the registered `segment_aggregate_ivm` C-API aggregate over the same segments |
 
-The C++ executable must pass equality gates before timings are meaningful. Outputs include per-trial timings, summary CSV/JSON, and EXPLAIN text; the original recorded outputs are retained in `experiments/duckdb_benchmark/` for provenance. Wall-clock timing depends on hardware, DuckDB build and compiler. On systems requiring a library preload, the original script also accepts `DUCKDB_PRELOAD`.
+The C++ executable must pass equality gates before timings are meaningful. Outputs include per-trial timings, summary CSV/JSON, and EXPLAIN text. The original recorded outputs are retained in `experiments/duckdb_benchmark/` for provenance. Wall-clock timing depends on hardware, DuckDB build and compiler. On systems requiring a library preload, the original script also accepts `DUCKDB_PRELOAD`.
 
 ### 🔁 5. Convenient smoke test
 
@@ -115,8 +115,8 @@ Runs both semantic scripts on small deterministic samples, plus the formula chec
 
 ## 📊 Reported Evaluation Context
 
-The manuscript reports **60,000 LOCF/SUM semantic cases**, a separately evaluated **100,000-case linear/SUM kernel**, and a native query comparison with pooled medians of 3.286 ms (Direct), 0.624 ms (Generic segment SQL), and 0.500 ms (Native Segment-State). These **are historical paper-reported figures**, not fresh benchmark results. The linear/SUM kernel, SQL binder suite, and measured maintenance/selector harnesses are **not present as executable implementations** in this archive; do not interpret the included files as independently reproducing those parts.
+The manuscript reports **60,000 LOCF/SUM semantic cases**, a separately evaluated **100,000-case linear/SUM kernel**, and a native query comparison with pooled medians of 3.286 ms (Direct), 0.624 ms (Generic segment SQL), and 0.500 ms (Native Segment-State). These **are historical paper-reported figures**, not fresh benchmark results. The linear/SUM kernel, SQL binder suite, and measured maintenance/selector harnesses are **not present as executable implementations** in this archive. The included files should not be interpreted as independently reproducing those parts.
 
 ## 🧾 Source Preservation
 
-See [`docs/source_inventory.md`](docs/source_inventory.md) for an original-to-new file mapping with SHA-256 checksums; the root `README.md` is the only README in this repository. All **nine original Python scripts**, the **C++ benchmark**, the **SQL comparator**, and the **native benchmark shell script** are retained; only filename references in affected scripts were changed. The manuscript-only `build_paper.sh`, paper source, generated figures, and compiled executable are intentionally omitted.
+See [`docs/source_inventory.md`](docs/source_inventory.md) for an original-to-new file mapping with SHA-256 checksums. The root `README.md` is the only README in this repository. All **nine original Python scripts**, the **C++ benchmark**, the **SQL comparator**, and the **native benchmark shell script** are retained. Only filename references in affected scripts were changed. The manuscript-only `build_paper.sh`, paper source, generated figures, and compiled executable are intentionally omitted.
