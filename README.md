@@ -4,8 +4,6 @@
 
 This repository collects the **original source code and experimental records** available in the Segment-State artifact. Instead of expanding a sparse observation history into every generated time bucket, Segment-State uses compact, **ownership-preserving segments** to represent the bucket dependencies needed for semantically correct aggregation.
 
-> **Reproducibility scope.** This is a cleaned packaging of the **provided source archive**, not an implementation of components absent from that archive. Existing experiment code has been moved into descriptive directories **without rewriting its algorithms**. The full optimizer/planner integration, concurrent publication/recovery, native linear/SUM implementation, and native maintenance/selector experiments are **not** supplied as complete runnable implementations here.
-
 ## ✨ Main Contributions
 
 1. **🔐 Ownership-aware substitution.** Formalizes bucket identity, ownership/dependency, partitioning, nulls, clipping, and aggregate-closure conditions that make a compact segment representation a safe substitute for generated gap-fill buckets.
@@ -19,8 +17,6 @@ SegmentState/
 ├── 📖 README.md
 ├── 📦 requirements.txt
 ├── 📦 requirements-legacy.txt
-├── 🧾 LICENSE_NOTICE.md
-├── 🛡️ .gitignore
 ├── 🧪 experiments/
 │   ├── 🎲 semantic_randomized/
 │   │   ├── 🐍 run_semantic_stress.py      # Broad LOCF/SUM checks
