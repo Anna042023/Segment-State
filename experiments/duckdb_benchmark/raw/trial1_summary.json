@@ -1,0 +1,23 @@
+{
+  "duckdb_version": "v1.5.5|d8cdaa33fd|Variegata",
+  "threads": 1,
+  "partitions": 100,
+  "observations": 1100,
+  "segment_rows": 1100,
+  "generated_bucket_rows": 8600,
+  "overlapping_segments": 1000,
+  "boundary_reconstructions": 200,
+  "repetitions": 33,
+  "order_schedule": "balanced 3-cycle rotation",
+  "direct_median_ms": 3.25846,
+  "generic_segment_sql_median_ms": 0.59886,
+  "native_segment_median_ms": 0.498619,
+  "direct_over_generic": 5.4411,
+  "direct_over_native": 6.53497,
+  "generic_over_native": 1.20104,
+  "direct_generic_equality_failures": 0,
+  "direct_native_equality_failures": 0,
+  "max_abs_diff_direct_generic": 1.27898e-13,
+  "max_abs_diff_direct_native": 1.27898e-13,
+  "native_explain_visible": true
+}

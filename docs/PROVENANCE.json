@@ -1,0 +1,10 @@
+{
+  "paper": "C",
+  "name": "Segment-State",
+  "paper_source_version": "R74P39",
+  "historical_evidence_origin": "ABC_SIGMOD_R80_THREE_ROUTE_BASELINE.zip",
+  "verification_level": "file_inventory_and_partial_local_checks",
+  "latest_available_pdf_sha256": "939852bfd116bddb67c8d2c70a49074cc9c8fcc3f4b0c7e83f52ce3fc91e2dd0",
+  "native_operator_complete": "historical_R80_C_API_runner_only",
+  "missing": "The C++ runner requires compatible DuckDB headers/library, and is an R80 historical experiment. Complete integrated planner, atomic publication/recovery, and native linear-fill maintenance are not present."
+}

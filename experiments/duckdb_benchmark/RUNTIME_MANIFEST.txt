@@ -1,0 +1,11 @@
+DuckDB: v1.5.5
+SourceID: d8cdaa33fd
+Codename: Variegata
+Threads: 1
+CPU: AMD EPYC 9V74 80-Core Processor (container exposes 5 cores)
+Compiler for R80 runner: g++ 14.2.0
+Official PyPI wheel file: duckdb-1.5.5-cp314-cp314-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl
+Wheel SHA-256: fbf0f2d48b43c6c304d00463b463c27ead6c4b01c3c1816b750f728decf71afe
+Extracted _duckdb shared object SHA-256: 01a93fcce3512274b15367251182645b07f2e8caec36bfaba5a1e3db7358b067
+R80 runner SHA-256: 7059178c8183b670922b747af0b8ed523b57e8a371e2ee82f90c45d6dd4cda78
+Protocol: 5 fresh processes x 33 balanced counterbalanced repetitions; 165 timings per route

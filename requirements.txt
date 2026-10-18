@@ -1,0 +1,4 @@
+# Core semantic-property experiments
+numpy>=1.24
+pandas>=1.5
+matplotlib>=3.6

@@ -1,0 +1,76 @@
+{
+  "trials": 5,
+  "repetitions_per_trial": 33,
+  "total_timings_per_route": 165,
+  "aggregate_median_ms": {
+    "direct": 3.285811,
+    "generic": 0.624229,
+    "native": 0.500252
+  },
+  "aggregate_ratios": {
+    "direct_over_generic": 5.263791012593134,
+    "direct_over_native": 6.568311570968231,
+    "generic_over_native": 1.247829094136555
+  },
+  "trial_medians": [
+    {
+      "direct": 3.25846,
+      "generic": 0.59886,
+      "native": 0.498619,
+      "trial": "trial1",
+      "d_over_g": 5.441104765721538,
+      "d_over_n": 6.534969585996523,
+      "g_over_n": 1.2010372649257248
+    },
+    {
+      "direct": 3.448676,
+      "generic": 0.62518,
+      "native": 0.51159,
+      "trial": "trial2",
+      "d_over_g": 5.516292907642599,
+      "d_over_n": 6.741093453742255,
+      "g_over_n": 1.222033268828554
+    },
+    {
+      "direct": 3.200152,
+      "generic": 0.640183,
+      "native": 0.488054,
+      "trial": "trial3",
+      "d_over_g": 4.998808153293668,
+      "d_over_n": 6.556962959016831,
+      "g_over_n": 1.311705262122634
+    },
+    {
+      "direct": 3.285811,
+      "generic": 0.629937,
+      "native": 0.508314,
+      "trial": "trial4",
+      "d_over_g": 5.21609462533555,
+      "d_over_n": 6.46413634092313,
+      "g_over_n": 1.2392674606640774
+    },
+    {
+      "direct": 3.250167,
+      "generic": 0.629136,
+      "native": 0.497008,
+      "trial": "trial5",
+      "d_over_g": 5.166080148012512,
+      "d_over_n": 6.5394661655345585,
+      "g_over_n": 1.265846827415253
+    }
+  ],
+  "trial_median_ranges_ms": {
+    "direct": [
+      3.200152,
+      3.448676
+    ],
+    "generic": [
+      0.59886,
+      0.640183
+    ],
+    "native": [
+      0.488054,
+      0.51159
+    ]
+  }
+}
